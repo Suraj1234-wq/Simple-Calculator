@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Simple Calculator</title>
+</head>
+<body>
+
+   <div class="container">
+    <input type="text" id="box" placeholder=" " readonly>
+    <div class="btn">
+
+      <button onclick="addvalue('+')">+</button>
+      <button onclick="addvalue('-')">-</button>
+      <button onclick="addvalue('*')">*</button>
+      <button onclick="addvalue('/')">/</button>
+
+    </div>
+
+    <div class="btn">
+      <button class="number" onclick="addvalue('7')">7</button>
+      <button class="number" onclick="addvalue('8')">8</button>
+      <button class="number" onclick="addvalue('9')">9</button>
+      <button class="number" onclick="addvalue('4')">4</button>
+    </div>
+
+    <div class="btn">
+      <button class="number" onclick="addvalue('5')">5</button>
+      <button class="number" onclick="addvalue('6')">6</button>
+      <button class="number" onclick="addvalue('1')">1</button>
+      <button class="number" onclick="addvalue('2')">2</button>
+    </div>
+
+    <div class="btn">
+      <button class="number" onclick="addvalue('3')">3</button>
+      <button class="number" onclick="addvalue('0')">0</button>
+      <button class="number" onclick="addvalue('.')">.</button>
+      <button onclick="finish()">C</button>
+    </div>
+
+    <div class="btn1">
+      <button onclick="result()">=</button>
+    </div>
+ </div>
+  <script src="apps.js"></script>
+</body>
+</html>
